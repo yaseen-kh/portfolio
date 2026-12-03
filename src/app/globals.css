@@ -289,6 +289,14 @@ nav a.active { color: #fff; }
 .about-proj .text { max-width: 860px; margin-top: 24px; }
 .about-proj .text p { color: var(--muted); font-size: 16.5px; margin-bottom: 16px; }
 .about-proj .text strong { color: var(--navy); }
+.about-proj .text h2 { font-size: 24px; margin: 28px 0 10px; }
+.about-proj .text h2::after { display: none; }
+.about-proj .text h3 { font-size: 19px; margin: 22px 0 8px; color: var(--navy); }
+.about-proj .text ul, .about-proj .text ol { color: var(--muted); font-size: 16.5px; margin: 0 0 16px 22px; }
+.about-proj .text li { margin-bottom: 6px; }
+.about-proj .text blockquote { border-left: 4px solid var(--blue); padding-left: 16px; color: var(--muted); margin-bottom: 16px; }
+.about-proj .text code { background: var(--alt); padding: 1px 6px; border-radius: 4px; }
+.about-proj .text a { text-decoration: underline; }
  .pn { background: var(--alt); padding: 50px 0; }
 .pn .wrap { display: grid; grid-template-columns: 1fr auto 1fr; gap: 18px; align-items: center; }
 .pn a.nav-card { display: block; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px 22px; transition: transform .25s, box-shadow .25s; color: var(--navy); }

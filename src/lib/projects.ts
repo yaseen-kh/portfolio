@@ -7,7 +7,7 @@ export type ProjectView = {
   title: string; slug: string; summary: string; tagline: string; badge: string;
   cardTag: string; cardTech: string[]; category: string;
   status: "live" | "in-development" | "completed"; statusNote: string; clientNote: string;
-  liveUrl: string | null; description: string[];
+  liveUrl: string | null; description: string[]; descriptionHtml?: string;
   stack: { label: string; items: string[] }[];
   image: Img | null; images: Img[]; art: { emoji: string; gradient: string } | null;
   hasDetails: boolean; featured: boolean; published: boolean; order: number;

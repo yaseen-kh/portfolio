@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { requireAdmin } from "@/lib/session";
 import { connectDB } from "@/lib/mongodb";
 import { Project } from "@/models/Project";
+import DeleteButton from "../DeleteButton";
+import { deleteProject, togglePublished } from "../actions";
 
 export const dynamic = "force-dynamic";
 
@@ -16,6 +18,13 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
     <>
       <p><Link href="/y-admin/projects">&larr; All projects</Link></p>
       <h1>{p.title}</h1>
+      <div className="adm-actions" style={{ marginBottom: 18 }}>
+        <Link href={`/y-admin/projects/${p.slug}/edit`} className="adm-btn">Edit</Link>
+        <form action={togglePublished.bind(null, p.slug)}>
+          <button className="adm-btn-ghost">{p.published ? "Unpublish" : "Publish"}</button>
+        </form>
+        <DeleteButton action={deleteProject.bind(null, p.slug)} title={p.title} />
+      </div>
       <dl className="adm-dl">
         <dt>Slug</dt><dd>{p.slug}</dd>
         <dt>Category</dt><dd>{p.category || "-"}</dd>

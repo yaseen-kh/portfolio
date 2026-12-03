@@ -5,6 +5,7 @@ import SiteHeader from "@/components/SiteHeader";
 import Reveal from "@/components/Reveal";
 import Gallery from "@/components/Gallery";
 import { Inline } from "@/lib/markup";
+import { sanitizeDescription } from "@/lib/richtext";
 import { getProject, getProjects } from "@/lib/projects";
 
 export const revalidate = 60;
@@ -111,13 +112,17 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           <div className="wrap">
             <div className="eyebrow">Overview</div>
             <h2>About this project</h2>
-            <div className="text">
-              {p.description.map((d, i) => (
-                <p key={i}>
-                  <Inline text={d} />
-                </p>
-              ))}
-            </div>
+            {p.descriptionHtml ? (
+              <div className="text" dangerouslySetInnerHTML={{ __html: sanitizeDescription(p.descriptionHtml) }} />
+            ) : (
+              <div className="text">
+                {p.description.map((d, i) => (
+                  <p key={i}>
+                    <Inline text={d} />
+                  </p>
+                ))}
+              </div>
+            )}
           </div>
         </section>
 

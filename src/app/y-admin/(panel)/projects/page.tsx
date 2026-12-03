@@ -11,7 +11,10 @@ export default async function Projects() {
   const list = await Project.find().sort({ order: 1 }).select("title slug category status published featured order").lean();
   return (
     <>
-      <h1>Projects <small>({list.length})</small></h1>
+      <div className="adm-head">
+        <h1>Projects <small>({list.length})</small></h1>
+        <Link href="/y-admin/projects/new" className="adm-btn">+ New project</Link>
+      </div>
       <table className="adm-table">
         <thead><tr><th>#</th><th>Title</th><th>Category</th><th>Status</th><th>Visible</th></tr></thead>
         <tbody>

@@ -16,7 +16,8 @@ const ProjectSchema = new Schema(
     statusNote: { type: String, default: "" },
     clientNote: { type: String, default: "" },
     liveUrl: { type: String, default: null },
-    description: { type: [String], default: [] }, // paragraphs; **bold** and [text](url) allowed
+    description: { type: [String], default: [] }, // plain/legacy paragraphs (**bold** and [text](url) allowed)
+    descriptionHtml: { type: String, default: "" }, // rich text from the admin editor (sanitised)
     stack: { type: [{ label: String, items: [String], _id: false }], default: [] },
     image: { type: ImageSchema, default: null }, // card thumbnail
     images: { type: [ImageSchema], default: [] }, // gallery
