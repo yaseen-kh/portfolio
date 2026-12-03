@@ -1,0 +1,999 @@
+[
+  {
+    "title": "Netwoor AI",
+    "slug": "netwoor-ai",
+    "summary": "AI-powered professional networking platform. Agentic AI matches founders, investors and professionals by goals and intent, then pairs them for focused live video speed-networking sessions with AI meeting notes, connections and chat.",
+    "cardTag": "Featured · AI SaaS",
+    "cardTech": [
+      "Next.js",
+      "React",
+      "Node.js",
+      "MongoDB",
+      "TypeScript",
+      "Socket.io",
+      "Agora Video",
+      "AI / LLM"
+    ],
+    "image": {
+      "src": "/img/portfolio/netwoor/1.jpg",
+      "alt": "Netwoor AI landing page"
+    },
+    "art": null,
+    "featured": true,
+    "published": true,
+    "order": 10,
+    "hasDetails": true,
+    "liveUrl": "https://netwoor.ai/",
+    "badge": "Next.js · Node.js · AI",
+    "tagline": "AI-powered professional networking: smart matching, live video speed networking and AI meeting notes for founders, investors and professionals.",
+    "description": [
+      "**Netwoor AI** is an AI-powered professional networking platform that connects founders, investors, mentors and business professionals through intelligent matching instead of random introductions. Its Agentic AI analyses goals, interests and professional intent to recommend the right people.",
+      "The core feature is **live speed networking**: users join an event (a “Netwos”), are paired automatically by an AI matching engine, and meet in short, focused one-to-one **video calls** with an on-screen profile of the person they are speaking to, private notes, quick ratings and one-click connection requests. The platform also includes **AI meeting notes** that summarise each conversation, a personalised dashboard, connections and chat, conferences and startup communities.",
+      "The product is delivered as four connected parts: a **Next.js / React** web app for users, a **Node.js (Express) + MongoDB** core backend handling authentication, profiles, events, billing and real-time features (Socket.io, Agora video tokens), a dedicated **TypeScript matching-engine microservice** that manages the live queue and ranks pairs using LLM scoring with a deterministic fallback, and a **Next.js admin dashboard** for managing events, content and analytics.",
+      "Live at [netwoor.ai](https://netwoor.ai/)."
+    ],
+    "images": [
+      {
+        "src": "/img/portfolio/netwoor/1.jpg",
+        "alt": "Netwoor AI screenshot 1"
+      },
+      {
+        "src": "/img/portfolio/netwoor/2.jpg",
+        "alt": "Netwoor AI screenshot 2"
+      },
+      {
+        "src": "/img/portfolio/netwoor/3.jpg",
+        "alt": "Netwoor AI screenshot 3"
+      }
+    ],
+    "stack": [
+      {
+        "label": "Frontend",
+        "items": [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "Redux"
+        ]
+      },
+      {
+        "label": "Backend",
+        "items": [
+          "Node.js",
+          "Express",
+          "MongoDB",
+          "Socket.io"
+        ]
+      },
+      {
+        "label": "AI & Matching",
+        "items": [
+          "Agentic AI",
+          "LLM ranking",
+          "Matching engine (Fastify)"
+        ]
+      },
+      {
+        "label": "Real-time & Payments",
+        "items": [
+          "Agora video",
+          "Firebase",
+          "Paddle"
+        ]
+      }
+    ],
+    "category": "AI Networking Platform (SaaS)",
+    "statusNote": "",
+    "clientNote": "",
+    "status": "live"
+  },
+  {
+    "title": "Tavrixo Learn",
+    "slug": "tavrixo-learn",
+    "summary": "Full Learning Management System with admin, instructor and student dashboards, course builder, quizzes, assignments, progress tracking and verifiable PDF certificates.",
+    "cardTag": "LMS · In development",
+    "cardTech": [
+      "Laravel 13",
+      "React",
+      "TypeScript",
+      "Inertia"
+    ],
+    "image": {
+      "src": "/img/portfolio/tavrixo-learn/1.jpg",
+      "alt": "Tavrixo Learn landing page"
+    },
+    "art": null,
+    "featured": false,
+    "published": true,
+    "order": 20,
+    "hasDetails": true,
+    "liveUrl": null,
+    "badge": "Laravel · React · In development",
+    "tagline": "A complete Learning Management System: courses, quizzes, assignments, progress tracking and certificates, with separate dashboards for admins, instructors and students.",
+    "description": [
+      "**Tavrixo Learn** is a full-featured **Learning Management System** where administrators, instructors and students each get their own dashboard and can only do what their role allows, enforced on the server with policies, not just hidden buttons.",
+      "**Instructors** build courses with a 4-step wizard: modules and lessons (text, video, PDF/documents, downloads, external links), quizzes and assignments, drag-and-drop ordering, and draft / published / archived states. They grade submissions with points and written feedback, post announcements and track every learner’s progress.",
+      "**Students** browse a searchable catalog, enroll, and learn in a lesson player with a curriculum sidebar, per-course progress and a “continue learning” shortcut. Quizzes (multiple choice and true/false) are graded automatically with attempt limits and result history; assignments accept text and file submissions with late flags; and on completion a **PDF certificate** with a unique code that anyone can verify online is issued.",
+      "**Admins** manage users, roles, courses, categories and enrollments, review certificate requests, and monitor the platform with charts, enrollment and completion reports (CSV export) and a full activity log. Security includes two-factor authentication, passkeys, rate limiting and safe file uploads. The interface is responsive with light and dark themes.",
+      "Screenshots show the local development build with demo data."
+    ],
+    "images": [
+      {
+        "src": "/img/portfolio/tavrixo-learn/1.jpg",
+        "alt": "Tavrixo Learn screenshot 1"
+      },
+      {
+        "src": "/img/portfolio/tavrixo-learn/2.jpg",
+        "alt": "Tavrixo Learn screenshot 2"
+      },
+      {
+        "src": "/img/portfolio/tavrixo-learn/3.jpg",
+        "alt": "Tavrixo Learn screenshot 3"
+      },
+      {
+        "src": "/img/portfolio/tavrixo-learn/4.jpg",
+        "alt": "Tavrixo Learn screenshot 4"
+      },
+      {
+        "src": "/img/portfolio/tavrixo-learn/5.jpg",
+        "alt": "Tavrixo Learn screenshot 5"
+      },
+      {
+        "src": "/img/portfolio/tavrixo-learn/6.jpg",
+        "alt": "Tavrixo Learn screenshot 6"
+      },
+      {
+        "src": "/img/portfolio/tavrixo-learn/7.jpg",
+        "alt": "Tavrixo Learn screenshot 7"
+      },
+      {
+        "src": "/img/portfolio/tavrixo-learn/8.jpg",
+        "alt": "Tavrixo Learn screenshot 8"
+      }
+    ],
+    "stack": [
+      {
+        "label": "Backend",
+        "items": [
+          "Laravel 13",
+          "PHP 8.3",
+          "MySQL",
+          "Fortify",
+          "Sanctum",
+          "Roles & Permissions"
+        ]
+      },
+      {
+        "label": "Frontend",
+        "items": [
+          "React 19",
+          "TypeScript",
+          "Inertia.js",
+          "Tailwind CSS 4",
+          "shadcn/ui"
+        ]
+      },
+      {
+        "label": "Features & Tools",
+        "items": [
+          "Tiptap editor",
+          "Recharts",
+          "Drag & drop",
+          "PDF certificates",
+          "Activity log",
+          "Pest tests"
+        ]
+      }
+    ],
+    "category": "Learning Management System (LMS)",
+    "statusNote": "In development, client project, no public link yet",
+    "clientNote": "",
+    "status": "in-development"
+  },
+  {
+    "title": "Hampton Watercraft",
+    "slug": "hampton-watercraft",
+    "summary": "Boat dealership website and CMS: searchable inventory, brand pages, financing leads and a full admin panel. One of **100+ dealer sites** on the same platform that I have worked on.",
+    "cardTag": "Dealer Platform · Live",
+    "cardTech": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "AWS"
+    ],
+    "image": {
+      "src": "/img/portfolio/hampton-watercraft/1.jpg",
+      "alt": "Hampton Watercraft home page"
+    },
+    "art": null,
+    "featured": false,
+    "published": true,
+    "order": 30,
+    "hasDetails": true,
+    "liveUrl": "https://www.hamptonwatercraft.com/",
+    "badge": "Node.js · MongoDB · AWS",
+    "tagline": "A boat dealership website and content platform for a Long Island marine group, one of 100+ dealer sites built on the same platform.",
+    "description": [
+      "**Hampton Watercraft & Marine** is a boat dealership on Long Island, New York, with on-water marinas in Hampton Bays, Eastport and Babylon. The website lets visitors discover boats, learn about the brands the dealer carries (Boston Whaler, Key West, Tiara Yachts, Navan, Brig, Yamaha WaveRunner) and get in touch to buy, finance, trade or service.",
+      "**For visitors:** a searchable, filterable inventory (condition, brand, model, length, year and price) with grid and list views, SEO-friendly filter URLs, boat detail pages with galleries, specifications and pricing, plus brand pages, specials, events, blog, careers, live cams and marina/service/storage pages. Forms for financing pre-approval, value-my-trade and contact turn visits into qualified leads.",
+      "**For the dealer:** a full admin panel to manage inventory, brands, blog posts, events, landing pages (visual page builder), SEO metadata and Schema.org structured data, and email notifications, so the team can keep the site fresh without developer help.",
+      "The platform is built on **Node.js, Express and MongoDB** with server-rendered Handlebars templates, and runs on **AWS** (Elastic Beanstalk with a managed build pipeline, secrets in AWS Secrets Manager). This is one of **100+ dealer websites** built and maintained on the same platform, each with its own branding, design and content, and I have worked on these projects.",
+      "Live at [hamptonwatercraft.com](https://www.hamptonwatercraft.com/)."
+    ],
+    "images": [
+      {
+        "src": "/img/portfolio/hampton-watercraft/1.jpg",
+        "alt": "Hampton Watercraft screenshot 1"
+      },
+      {
+        "src": "/img/portfolio/hampton-watercraft/2.jpg",
+        "alt": "Hampton Watercraft screenshot 2"
+      },
+      {
+        "src": "/img/portfolio/hampton-watercraft/3.jpg",
+        "alt": "Hampton Watercraft screenshot 3"
+      },
+      {
+        "src": "/img/portfolio/hampton-watercraft/4.jpg",
+        "alt": "Hampton Watercraft screenshot 4"
+      },
+      {
+        "src": "/img/portfolio/hampton-watercraft/5.jpg",
+        "alt": "Hampton Watercraft screenshot 5"
+      }
+    ],
+    "stack": [
+      {
+        "label": "Backend",
+        "items": [
+          "Node.js",
+          "Express",
+          "MongoDB",
+          "Socket.io",
+          "SendGrid"
+        ]
+      },
+      {
+        "label": "Frontend",
+        "items": [
+          "Handlebars",
+          "jQuery",
+          "Bootstrap",
+          "Gulp"
+        ]
+      },
+      {
+        "label": "Cloud",
+        "items": [
+          "AWS Elastic Beanstalk",
+          "ECR / CodeBuild",
+          "Secrets Manager",
+          "S3"
+        ]
+      }
+    ],
+    "category": "Dealer Website & CMS Platform",
+    "statusNote": "",
+    "clientNote": "",
+    "status": "live"
+  },
+  {
+    "title": "Sole Style",
+    "slug": "sole-style",
+    "summary": "Laravel online store with product catalog, cart, checkout, Stripe payments and admin panel.",
+    "cardTag": "E-commerce · Laravel",
+    "cardTech": [
+      "Laravel",
+      "Stripe",
+      "Admin Panel"
+    ],
+    "image": null,
+    "art": {
+      "emoji": "🛍️",
+      "gradient": "linear-gradient(135deg,#ff8a3d,#ff4f81)"
+    },
+    "featured": false,
+    "published": true,
+    "order": 40,
+    "hasDetails": false,
+    "liveUrl": null,
+    "description": [
+      "Laravel online store with product catalog, cart, checkout, Stripe payments and admin panel."
+    ],
+    "stack": [],
+    "images": [],
+    "badge": "E-commerce · Laravel",
+    "tagline": "Laravel online store with product catalog, cart, checkout, Stripe payments and admin panel.",
+    "category": "",
+    "statusNote": "",
+    "clientNote": "",
+    "status": "completed"
+  },
+  {
+    "title": "Learning Management System",
+    "slug": "learning-management-system",
+    "summary": "Online school with course purchase (Stripe), live Zoom classes, exams and progress tracking.",
+    "cardTag": "LMS · Laravel",
+    "cardTech": [
+      "Laravel",
+      "Stripe",
+      "Zoom"
+    ],
+    "image": null,
+    "art": {
+      "emoji": "🎓",
+      "gradient": "linear-gradient(135deg,#8b5cf6,#2f6bff)"
+    },
+    "featured": false,
+    "published": true,
+    "order": 50,
+    "hasDetails": false,
+    "liveUrl": null,
+    "description": [
+      "Online school with course purchase (Stripe), live Zoom classes, exams and progress tracking."
+    ],
+    "stack": [],
+    "images": [],
+    "badge": "LMS · Laravel",
+    "tagline": "Online school with course purchase (Stripe), live Zoom classes, exams and progress tracking.",
+    "category": "",
+    "statusNote": "",
+    "clientNote": "",
+    "status": "completed"
+  },
+  {
+    "title": "Loan Management System",
+    "slug": "loan-management-system",
+    "summary": "Loan origination and servicing with amortisation schedules, reminders and online payments.",
+    "cardTag": "Fintech · Canada",
+    "cardTech": [
+      "Laravel",
+      "Payments"
+    ],
+    "image": {
+      "src": "/img/portfolio/loan_system/1.jpg",
+      "alt": "Loan Management System"
+    },
+    "art": null,
+    "featured": false,
+    "published": true,
+    "order": 60,
+    "hasDetails": true,
+    "liveUrl": null,
+    "badge": "Laravel",
+    "tagline": "End-to-end loan processing for borrowers and lenders, with payments, documents and reports.",
+    "description": [
+      "The Loan Management System is designed to simplify and streamline the entire loan process for both borrowers and lenders. It provides a user-friendly platform where borrowers can easily apply for loans, submit necessary documentation, and track their application status in real-time. Lenders, on the other hand, can efficiently manage their loan portfolios, review applications, and make informed lending decisions.",
+      "The system facilitates seamless payment management, allowing borrowers to set up automatic payments and view their payment history. Lenders can generate detailed reports on loan performance, borrower activity, and payment trends, helping them make strategic decisions.",
+      "Additionally, the platform ensures all parties can upload and access important documents such as loan agreements, payment receipts, and legal documents, enhancing transparency and compliance. With a focus on user experience, the Loan Management System makes it easier for users to navigate terms and conditions, ensuring that all stakeholders are informed and satisfied throughout the loan lifecycle."
+    ],
+    "images": [
+      {
+        "src": "/img/portfolio/loan_system/1.jpg",
+        "alt": "Loan Management System screenshot 1"
+      },
+      {
+        "src": "/img/portfolio/loan_system/2.png",
+        "alt": "Loan Management System screenshot 2"
+      },
+      {
+        "src": "/img/portfolio/loan_system/3.jpg",
+        "alt": "Loan Management System screenshot 3"
+      }
+    ],
+    "stack": [
+      {
+        "label": "Tools",
+        "items": [
+          "HTML",
+          "CSS",
+          "Bootstrap 4",
+          "JavaScript",
+          "jQuery",
+          "AJAX",
+          "MySQL",
+          "PHP"
+        ]
+      },
+      {
+        "label": "Built with",
+        "items": [
+          "Laravel 8"
+        ]
+      }
+    ],
+    "category": "Web Development",
+    "statusNote": "",
+    "clientNote": "Company project, private, details not public",
+    "status": "completed"
+  },
+  {
+    "title": "Zumator Bot Game Backend",
+    "slug": "zumator-bot-game-backend",
+    "summary": "Complete REST API layer for a Telegram game (coins, cards, levels) consumed by Unity.",
+    "cardTag": "Game Backend",
+    "cardTech": [
+      "Laravel",
+      "REST API",
+      "Telegram"
+    ],
+    "image": null,
+    "art": {
+      "emoji": "🎮",
+      "gradient": "linear-gradient(135deg,#19c6e6,#2f6bff)"
+    },
+    "featured": false,
+    "published": true,
+    "order": 70,
+    "hasDetails": false,
+    "liveUrl": null,
+    "description": [
+      "Complete REST API layer for a Telegram game (coins, cards, levels) consumed by Unity."
+    ],
+    "stack": [],
+    "images": [],
+    "badge": "Game Backend",
+    "tagline": "Complete REST API layer for a Telegram game (coins, cards, levels) consumed by Unity.",
+    "category": "",
+    "statusNote": "",
+    "clientNote": "",
+    "status": "completed"
+  },
+  {
+    "title": "Stardom (UK Film Studio)",
+    "slug": "stardom-uk",
+    "summary": "Talent-casting portal with paid registration, audition workflow and admin panel.",
+    "cardTag": "Casting · UK",
+    "cardTech": [
+      "Laravel",
+      "Payments",
+      "Admin Panel"
+    ],
+    "image": {
+      "src": "/img/portfolio/stardom_uk/1.jpg",
+      "alt": "Stardom UK"
+    },
+    "art": null,
+    "featured": false,
+    "published": true,
+    "order": 80,
+    "hasDetails": true,
+    "liveUrl": null,
+    "badge": "Laravel",
+    "tagline": "Film casting and role management platform for the UK entertainment industry.",
+    "description": [
+      "Stardom UK is a sophisticated film casting and role management platform tailored for the entertainment industry. Built with Laravel, this application offers an efficient workflow for casting directors and producers, enabling them to manage auditions, roles, and talent profiles seamlessly. The platform allows for easy collaboration between casting teams, with features such as role assignments, audition scheduling, and real-time communication tools. Stardom UK is designed to streamline the casting process, making it more effective and organized while providing users with a rich experience that enhances their casting efforts."
+    ],
+    "images": [
+      {
+        "src": "/img/portfolio/stardom_uk/1.jpg",
+        "alt": "Stardom (UK Film Studio) screenshot 1"
+      },
+      {
+        "src": "/img/portfolio/stardom_uk/2.jpg",
+        "alt": "Stardom (UK Film Studio) screenshot 2"
+      },
+      {
+        "src": "/img/portfolio/stardom_uk/3.jpg",
+        "alt": "Stardom (UK Film Studio) screenshot 3"
+      }
+    ],
+    "stack": [
+      {
+        "label": "Tools",
+        "items": [
+          "HTML",
+          "CSS",
+          "Bootstrap 4",
+          "JavaScript",
+          "jQuery",
+          "AJAX",
+          "MySQL",
+          "PHP"
+        ]
+      },
+      {
+        "label": "Built with",
+        "items": [
+          "Laravel 8"
+        ]
+      }
+    ],
+    "category": "Web Development",
+    "statusNote": "",
+    "clientNote": "Company project, private, details not public",
+    "status": "completed"
+  },
+  {
+    "title": "RG Taxi",
+    "slug": "rg-taxi",
+    "summary": "Uber-style ride-hailing app; added booking modules and fixed legacy bugs.",
+    "cardTag": "Ride-hailing · UAE",
+    "cardTech": [
+      "Laravel",
+      "Booking"
+    ],
+    "image": null,
+    "art": {
+      "emoji": "🚕",
+      "gradient": "linear-gradient(135deg,#17b26a,#19c6e6)"
+    },
+    "featured": false,
+    "published": true,
+    "order": 90,
+    "hasDetails": false,
+    "liveUrl": null,
+    "description": [
+      "Uber-style ride-hailing app; added booking modules and fixed legacy bugs."
+    ],
+    "stack": [],
+    "images": [],
+    "badge": "Ride-hailing · UAE",
+    "tagline": "Uber-style ride-hailing app; added booking modules and fixed legacy bugs.",
+    "category": "",
+    "statusNote": "",
+    "clientNote": "",
+    "status": "completed"
+  },
+  {
+    "title": "Safety Survey (Firepower)",
+    "slug": "safety-survey",
+    "summary": "Survey system that scores answers, generates reports and sends results by SMS (Twilio).",
+    "cardTag": "Survey · SMS",
+    "cardTech": [
+      "Laravel",
+      "Twilio",
+      "Reports"
+    ],
+    "image": {
+      "src": "/img/portfolio/firepower/1.jpg",
+      "alt": "Safety Survey (Firepower)"
+    },
+    "art": null,
+    "featured": false,
+    "published": true,
+    "order": 100,
+    "hasDetails": true,
+    "liveUrl": null,
+    "badge": "Laravel",
+    "tagline": "Safety survey app that scores answers and generates detailed compliance reports.",
+    "description": [
+      "Firepower is a comprehensive application designed to enhance safety management within organizations. It allows users to conduct surveys with safety-related questions that assess the readiness and compliance of candidates and employees. Users can easily create, distribute, and manage these surveys, ensuring that all safety concerns are addressed. The application provides a seamless interface for users to provide answers to the survey questions, enabling a thorough evaluation of safety practices. After responses are collected, Firepower generates detailed reports that summarize the findings, highlighting key areas of concern and compliance levels. This functionality not only streamlines the safety assessment process but also empowers organizations to make informed decisions based on data-driven insights.",
+      "Each survey is **scored automatically** based on the answers given, and the final results are delivered to users by **SMS using Twilio**, so candidates and managers get their outcome instantly. Built with **Laravel**, with secure data handling and an admin interface to manage surveys, questions and reports."
+    ],
+    "images": [
+      {
+        "src": "/img/portfolio/firepower/1.jpg",
+        "alt": "Safety Survey (Firepower) screenshot 1"
+      },
+      {
+        "src": "/img/portfolio/firepower/2.jpg",
+        "alt": "Safety Survey (Firepower) screenshot 2"
+      },
+      {
+        "src": "/img/portfolio/firepower/3.jpg",
+        "alt": "Safety Survey (Firepower) screenshot 3"
+      },
+      {
+        "src": "/img/portfolio/firepower/4.jpg",
+        "alt": "Safety Survey (Firepower) screenshot 4"
+      }
+    ],
+    "stack": [
+      {
+        "label": "Tools",
+        "items": [
+          "HTML",
+          "CSS",
+          "Bootstrap 4",
+          "JavaScript",
+          "jQuery",
+          "AJAX",
+          "MySQL",
+          "PHP"
+        ]
+      },
+      {
+        "label": "Built with",
+        "items": [
+          "Laravel 9"
+        ]
+      }
+    ],
+    "category": "Web Development",
+    "statusNote": "",
+    "clientNote": "Company project, private, details not public",
+    "status": "completed"
+  },
+  {
+    "title": "Protoj",
+    "slug": "protoj",
+    "summary": "Laravel SaaS platform with real-time features and a scalable architecture.",
+    "cardTag": "SaaS · BBtech UAE",
+    "cardTech": [
+      "Laravel",
+      "Real-time",
+      "SaaS"
+    ],
+    "image": null,
+    "art": {
+      "emoji": "☁️",
+      "gradient": "linear-gradient(135deg,#ffb020,#ff6a3d)"
+    },
+    "featured": false,
+    "published": true,
+    "order": 110,
+    "hasDetails": false,
+    "liveUrl": null,
+    "description": [
+      "Laravel SaaS platform with real-time features and a scalable architecture."
+    ],
+    "stack": [],
+    "images": [],
+    "badge": "SaaS · BBtech UAE",
+    "tagline": "Laravel SaaS platform with real-time features and a scalable architecture.",
+    "category": "",
+    "statusNote": "",
+    "clientNote": "",
+    "status": "completed"
+  },
+  {
+    "title": "HRMS",
+    "slug": "hrms",
+    "summary": "Attendance, payroll, invoicing, expenses and project reporting.",
+    "cardTag": "Core PHP",
+    "cardTech": [
+      "Core PHP",
+      "MySQL",
+      "Payroll"
+    ],
+    "image": {
+      "src": "/img/portfolio/hrms/1.jpg",
+      "alt": "HRMS"
+    },
+    "art": null,
+    "featured": false,
+    "published": true,
+    "order": 120,
+    "hasDetails": true,
+    "liveUrl": null,
+    "badge": "Core PHP",
+    "tagline": "HR management with attendance, payroll, invoicing, expenses and reporting.",
+    "description": [
+      "The HRMS (Human Resource Management System) is a robust platform designed to streamline human resource processes within organizations. This system features an integrated attendance management module that allows for real-time tracking of employee attendance, leaves, and overall productivity. Developed using PHP, the HRMS offers an intuitive interface for both administrators and employees, facilitating easy access to vital HR information. Key functionalities include automated reporting, performance evaluations, and workflow optimization to enhance efficiency in managing human resources. This comprehensive solution supports organizations in optimizing their HR operations and ensuring compliance with labor regulations."
+    ],
+    "images": [
+      {
+        "src": "/img/portfolio/hrms/1.jpg",
+        "alt": "HRMS screenshot 1"
+      },
+      {
+        "src": "/img/portfolio/hrms/2.jpg",
+        "alt": "HRMS screenshot 2"
+      }
+    ],
+    "stack": [
+      {
+        "label": "Tools",
+        "items": [
+          "HTML",
+          "CSS",
+          "Bootstrap 4",
+          "JavaScript",
+          "jQuery",
+          "AJAX",
+          "MySQL",
+          "PHP"
+        ]
+      },
+      {
+        "label": "Built with",
+        "items": [
+          "PHP core"
+        ]
+      }
+    ],
+    "category": "Web Development",
+    "statusNote": "",
+    "clientNote": "Company project, private, details not public",
+    "status": "completed"
+  },
+  {
+    "title": "Applicant Tracking System",
+    "slug": "applicant-tracking-system",
+    "summary": "Job posting, candidate applications and hiring reports.",
+    "cardTag": "CodeIgniter 3",
+    "cardTech": [
+      "CodeIgniter 3",
+      "MySQL"
+    ],
+    "image": {
+      "src": "/img/portfolio/applicant_tracking_system/1.jpg",
+      "alt": "Applicant Tracking System"
+    },
+    "art": null,
+    "featured": false,
+    "published": true,
+    "order": 130,
+    "hasDetails": true,
+    "liveUrl": null,
+    "badge": "CodeIgniter 3",
+    "tagline": "Streamline hiring: post jobs, receive applications and manage candidates and reports in one place.",
+    "description": [
+      "This app serves as a one-stop solution for hiring candidates, allowing users to create and share job listings, receive candidate applications, and efficiently manage all associated reports."
+    ],
+    "images": [
+      {
+        "src": "/img/portfolio/applicant_tracking_system/1.jpg",
+        "alt": "Applicant Tracking System screenshot 1"
+      },
+      {
+        "src": "/img/portfolio/applicant_tracking_system/2.jpg",
+        "alt": "Applicant Tracking System screenshot 2"
+      }
+    ],
+    "stack": [
+      {
+        "label": "Tools",
+        "items": [
+          "HTML",
+          "CSS",
+          "Bootstrap 4",
+          "JavaScript",
+          "jQuery",
+          "AJAX",
+          "MySQL",
+          "PHP"
+        ]
+      },
+      {
+        "label": "Built with",
+        "items": [
+          "PHP CodeIgniter 3"
+        ]
+      }
+    ],
+    "category": "Web Development",
+    "statusNote": "",
+    "clientNote": "Company project, private, details not public",
+    "status": "completed"
+  },
+  {
+    "title": "London School Management System",
+    "slug": "london-school-management-system",
+    "summary": "School operations, student records and administrative tasks in one platform.",
+    "cardTag": "Education",
+    "cardTech": [
+      "Laravel",
+      "Admin Panel"
+    ],
+    "image": {
+      "src": "/img/portfolio/london_internation_study/1.jpg",
+      "alt": "London School Management System"
+    },
+    "art": null,
+    "featured": false,
+    "published": true,
+    "order": 140,
+    "hasDetails": true,
+    "liveUrl": null,
+    "badge": "Laravel",
+    "tagline": "All-in-one school management: enrollment, records, grading, attendance and reports.",
+    "description": [
+      "The **London School Management System** is an all-encompassing platform designed for the efficient management of educational institutions. Developed with Laravel, this system integrates various functionalities, including student enrollment, record management, grading, and administrative tasks. It aims to simplify school operations by providing a user-friendly interface for teachers, administrators, and parents. The system also includes features for tracking attendance, managing schedules, and generating reports, ensuring that all aspects of school management are streamlined. With its comprehensive approach, the London School Management System helps educational institutions operate more efficiently and enhance the overall learning experience for students."
+    ],
+    "images": [
+      {
+        "src": "/img/portfolio/london_internation_study/1.jpg",
+        "alt": "London School Management System screenshot 1"
+      },
+      {
+        "src": "/img/portfolio/london_internation_study/2.jpg",
+        "alt": "London School Management System screenshot 2"
+      },
+      {
+        "src": "/img/portfolio/london_internation_study/3.jpg",
+        "alt": "London School Management System screenshot 3"
+      }
+    ],
+    "stack": [
+      {
+        "label": "Tools",
+        "items": [
+          "HTML",
+          "CSS",
+          "Bootstrap 4",
+          "JavaScript",
+          "jQuery",
+          "AJAX",
+          "MySQL",
+          "PHP"
+        ]
+      },
+      {
+        "label": "Built with",
+        "items": [
+          "Laravel 8"
+        ]
+      }
+    ],
+    "category": "Web Development",
+    "statusNote": "",
+    "clientNote": "Company project, private, details not public",
+    "status": "completed"
+  },
+  {
+    "title": "Toursbayt",
+    "slug": "toursbayt",
+    "summary": "Tour management platform on Odoo with booking and itinerary management.",
+    "cardTag": "Odoo",
+    "cardTech": [
+      "Odoo",
+      "Booking"
+    ],
+    "image": {
+      "src": "/img/portfolio/odoo_toursbyt/1.jpg",
+      "alt": "Toursbayt"
+    },
+    "art": null,
+    "featured": false,
+    "published": true,
+    "order": 150,
+    "hasDetails": true,
+    "liveUrl": null,
+    "badge": "Odoo",
+    "tagline": "Tour management platform with bookings, itineraries and customer management.",
+    "description": [
+      "**Toursbayt** is an innovative tour management platform developed on the Odoo framework, aimed at transforming the travel and tourism industry. This application offers comprehensive features for managing bookings, itineraries, and customer interactions, ensuring a seamless experience for both travelers and tour operators. With its user-friendly interface, Toursbayt allows users to browse available tours, make reservations, and receive real-time updates on their travel plans. The platform also integrates payment processing and customer feedback systems, enabling tour operators to enhance their service offerings. Toursbayt is designed to elevate the travel experience by simplifying the booking process and improving operational efficiency."
+    ],
+    "images": [
+      {
+        "src": "/img/portfolio/odoo_toursbyt/1.jpg",
+        "alt": "Toursbayt screenshot 1"
+      },
+      {
+        "src": "/img/portfolio/odoo_toursbyt/2.jpg",
+        "alt": "Toursbayt screenshot 2"
+      },
+      {
+        "src": "/img/portfolio/odoo_toursbyt/3.jpg",
+        "alt": "Toursbayt screenshot 3"
+      }
+    ],
+    "stack": [
+      {
+        "label": "Built with",
+        "items": [
+          "Odoo"
+        ]
+      }
+    ],
+    "category": "Web Development",
+    "statusNote": "",
+    "clientNote": "Company project, private, details not public",
+    "status": "completed"
+  },
+  {
+    "title": "MindSightLeader",
+    "slug": "mindsightleader",
+    "summary": "Leadership development platform for management skills and better decision-making.",
+    "cardTag": "Laravel",
+    "cardTech": [],
+    "image": {
+      "src": "/img/portfolio/leadership/1.jpg",
+      "alt": "MindSightLeader screenshot 1"
+    },
+    "art": null,
+    "featured": false,
+    "published": true,
+    "order": 1000,
+    "hasDetails": true,
+    "liveUrl": null,
+    "badge": "Laravel",
+    "tagline": "Leadership development platform for management skills and better decision-making.",
+    "description": [
+      "**MindSightLeader** is a leadership development platform crafted to cultivate essential management skills and improve decision-making processes among professionals. Utilizing Laravel for its development, the platform features interactive modules, personalized learning paths, and performance tracking to foster leadership capabilities. It offers a variety of resources, including training materials, assessments, and feedback mechanisms, to help individuals and teams enhance their leadership effectiveness. MindSightLeader aims to empower users with the tools and knowledge needed to thrive in today’s dynamic business environment, fostering a culture of continuous learning and improvement."
+    ],
+    "images": [
+      {
+        "src": "/img/portfolio/leadership/1.jpg",
+        "alt": "MindSightLeader screenshot 1"
+      },
+      {
+        "src": "/img/portfolio/leadership/2.jpg",
+        "alt": "MindSightLeader screenshot 2"
+      },
+      {
+        "src": "/img/portfolio/leadership/3.jpg",
+        "alt": "MindSightLeader screenshot 3"
+      }
+    ],
+    "stack": [
+      {
+        "label": "Tools",
+        "items": [
+          "HTML",
+          "CSS",
+          "Bootstrap 4",
+          "JavaScript",
+          "jQuery",
+          "AJAX",
+          "MySQL",
+          "PHP"
+        ]
+      },
+      {
+        "label": "Built with",
+        "items": [
+          "Laravel 8"
+        ]
+      }
+    ],
+    "category": "Web Development",
+    "statusNote": "",
+    "clientNote": "Company project, private, details not public",
+    "status": "completed"
+  },
+  {
+    "title": "School Fee & Receipt System",
+    "slug": "school-fee-receipt-system",
+    "summary": "School management with integrated fee tracking and receipt generation.",
+    "cardTag": "Core PHP",
+    "cardTech": [],
+    "image": {
+      "src": "/img/portfolio/school_system/1.jpg",
+      "alt": "School Fee & Receipt System screenshot 1"
+    },
+    "art": null,
+    "featured": false,
+    "published": true,
+    "order": 1010,
+    "hasDetails": true,
+    "liveUrl": null,
+    "badge": "Core PHP",
+    "tagline": "School management with integrated fee tracking and receipt generation.",
+    "description": [
+      "The **London School Management System & Receipt** is a specialized school management solution developed in **PHP** that incorporates features for effective fee management alongside traditional administrative tasks. This system enables educational institutions to manage student records, track payments, and generate receipts seamlessly. It provides a user-friendly interface for both administrators and parents, allowing for easy access to financial information and transparency in transactions. The integration of receipt tracking ensures that all payments are accounted for, enhancing financial management within schools. This platform aims to streamline operations while providing efficient solutions for managing student finances."
+    ],
+    "images": [
+      {
+        "src": "/img/portfolio/school_system/1.jpg",
+        "alt": "School Fee & Receipt System screenshot 1"
+      },
+      {
+        "src": "/img/portfolio/school_system/2.jpg",
+        "alt": "School Fee & Receipt System screenshot 2"
+      },
+      {
+        "src": "/img/portfolio/school_system/3.jpg",
+        "alt": "School Fee & Receipt System screenshot 3"
+      }
+    ],
+    "stack": [
+      {
+        "label": "Tools",
+        "items": [
+          "HTML",
+          "CSS",
+          "Bootstrap 4",
+          "JavaScript",
+          "jQuery",
+          "AJAX",
+          "MySQL",
+          "PHP"
+        ]
+      },
+      {
+        "label": "Built with",
+        "items": [
+          "PHP core"
+        ]
+      }
+    ],
+    "category": "Web Development",
+    "statusNote": "",
+    "clientNote": "Company project, private, details not public",
+    "status": "completed"
+  }
+]
